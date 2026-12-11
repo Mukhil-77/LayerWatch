@@ -1,0 +1,13 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+pyjwt>=2.8
+pyyaml>=6.0
+dpkt>=1.9.8
+psutil>=5.9
+httpx>=0.27
+python-multipart>=0.0.9
+reportlab>=4.0
+scikit-learn>=1.4
+numpy>=1.26
+# optional: scapy (Windows/Npcap capture or BPF filters), maxminddb (GeoLite2 / DB-IP), pandas (ml/train.py)

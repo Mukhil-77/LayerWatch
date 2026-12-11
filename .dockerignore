@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+data/*.db*
+data/secret.key
+data/rules.yml
+data/settings.json
+data/pcaps/
+data/ml/
+.pytest_cache/

@@ -1,0 +1,8 @@
+# LayerWatch signature rules. `content` uses Suricata syntax (|hex| allowed). Hot-reloaded on change.
+- {id: 9000010, name: "LW Mimikatz command in cleartext", severity: high, mitre: T1003, proto: tcp, content: ["sekurlsa::logonpasswords"], nocase: true}
+- {id: 9000011, name: "LW PowerShell download cradle", severity: high, mitre: T1059, proto: tcp, content: ["powershell", "downloadstring"], nocase: true}
+- {id: 9000012, name: "LW PHP web shell upload", severity: high, mitre: T1505.003, proto: tcp, dport: [80, 8080], content: ["<?php", "eval("], nocase: true}
+- {id: 9000013, name: "LW Reverse shell one-liner", severity: crit, mitre: T1059, proto: tcp, pcre: ["/bash\\s+-i\\s+>&\\s*/dev/tcp/"]}
+- {id: 9000014, name: "LW /etc/shadow disclosure in response", severity: high, mitre: T1003, proto: tcp, content: ["root:$"], nocase: false}
+- {id: 9000015, name: "LW Stratum cryptomining login", severity: med, mitre: T1496, proto: tcp, content: ["mining.subscribe"]}
+- {id: 9000016, name: "LW Telnet default credentials root/admin", severity: med, mitre: T1078, proto: tcp, dport: [23], content: ["admin"], enabled: false}

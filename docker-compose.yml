@@ -1,0 +1,31 @@
+# One command:  docker compose up --build        then open http://localhost:8000   (demo logins: admin/analyst/viewer, password "demo")
+services:
+  layerwatch:
+    build: .
+    env_file: .env
+    ports: ["127.0.0.1:8000:8000"]      # localhost only; put a TLS reverse proxy in front for remote access
+    volumes: ["lw-data:/data"]
+    restart: unless-stopped
+
+  # Real capture needs raw-socket rights and the host network. Run it unprivileged as a non-root user with only these two capabilities.
+  # Enable with:  docker compose --profile capture up --build
+  layerwatch-capture:
+    profiles: ["capture"]
+    build: .
+    env_file: .env
+    environment: { LW_MODE: live }
+    network_mode: host
+    cap_drop: [ALL]
+    cap_add: [NET_RAW, NET_ADMIN]
+    volumes: ["lw-data:/data"]
+
+  # Security Onion mode: mount the sensor data read-only.
+  layerwatch-so:
+    profiles: ["securityonion"]
+    build: .
+    env_file: .env
+    environment: { LW_MODE: securityonion }
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["lw-data:/data", "/nsm:/nsm:ro"]
+
+volumes: { lw-data: {} }

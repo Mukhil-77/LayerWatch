@@ -1,0 +1,748 @@
+[
+ {
+  "detected": true,
+  "ttd": 0.3,
+  "extra": [],
+  "id": "R1",
+  "cat": "Recon",
+  "label": "attack",
+  "desc": "SYN scan, 1000 ports in 10 s",
+  "secs": 0.2
+ },
+ {
+  "detected": true,
+  "ttd": 5.8,
+  "extra": [],
+  "id": "R2",
+  "cat": "Recon",
+  "label": "attack",
+  "desc": "SYN scan, 5 ports/s for 40 s",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 495.0,
+  "extra": [],
+  "id": "R3",
+  "cat": "Recon",
+  "label": "attack",
+  "desc": "EVASIVE slow scan, 1 port / 5 s",
+  "secs": 0.0
+ },
+ {
+  "detected": false,
+  "ttd": null,
+  "extra": [],
+  "id": "R4",
+  "cat": "Recon",
+  "label": "attack",
+  "desc": "EVASIVE short scan, 25 ports only",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 1.0,
+  "extra": [],
+  "id": "R5",
+  "cat": "Recon",
+  "label": "attack",
+  "desc": "host sweep, 100 hosts on 445",
+  "secs": 0.0
+ },
+ {
+  "detected": false,
+  "ttd": null,
+  "extra": [],
+  "id": "R6",
+  "cat": "Recon",
+  "label": "attack",
+  "desc": "EVASIVE distributed scan, 40 sources x 5 ports",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 0.3,
+  "extra": [],
+  "id": "R7",
+  "cat": "Recon",
+  "label": "attack",
+  "desc": "NULL scan, 400 ports",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 3.6,
+  "extra": [],
+  "id": "C1",
+  "cat": "Credentials",
+  "label": "attack",
+  "desc": "SSH brute force, 40 attempts in 16 s",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 708.0,
+  "extra": [],
+  "id": "C2",
+  "cat": "Credentials",
+  "label": "attack",
+  "desc": "EVASIVE low-and-slow SSH, 1 attempt / 12 s for 20 min",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 7.8,
+  "extra": [],
+  "id": "C3",
+  "cat": "Credentials",
+  "label": "attack",
+  "desc": "EVASIVE distributed SSH, 30 sources x 3",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 4.5,
+  "extra": [],
+  "id": "C4",
+  "cat": "Credentials",
+  "label": "attack",
+  "desc": "FTP brute force, 25 attempts",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 9.0,
+  "extra": [],
+  "id": "C5",
+  "cat": "Credentials",
+  "label": "attack",
+  "desc": "RDP brute force, 30 attempts",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 9.0,
+  "extra": [],
+  "id": "C6",
+  "cat": "Credentials",
+  "label": "attack",
+  "desc": "HTTP login brute force, 30 POSTs",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 0.6,
+  "extra": [],
+  "id": "D1",
+  "cat": "DoS",
+  "label": "attack",
+  "desc": "SYN flood, 3000 spoofed SYNs in 6 s",
+  "secs": 0.8
+ },
+ {
+  "detected": true,
+  "ttd": 3.0,
+  "extra": [],
+  "id": "D2",
+  "cat": "DoS",
+  "label": "attack",
+  "desc": "SYN flood at 100 SYN/s",
+  "secs": 0.1
+ },
+ {
+  "detected": false,
+  "ttd": null,
+  "extra": [],
+  "id": "D3",
+  "cat": "DoS",
+  "label": "attack",
+  "desc": "EVASIVE slow SYN flood, 40 SYN/s",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 1.0,
+  "extra": [],
+  "id": "D4",
+  "cat": "DoS",
+  "label": "attack",
+  "desc": "UDP flood, 800 pkts",
+  "secs": 0.1
+ },
+ {
+  "detected": true,
+  "ttd": 0.4,
+  "extra": [],
+  "id": "D5",
+  "cat": "DoS",
+  "label": "attack",
+  "desc": "ICMP flood, 400 echo requests",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 1.5,
+  "extra": [],
+  "id": "D6",
+  "cat": "DoS",
+  "label": "attack",
+  "desc": "DNS amplification, 60 large responses",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 2.0,
+  "extra": [
+   "Abnormal DNS TXT/NULL volume"
+  ],
+  "id": "N1",
+  "cat": "DNS",
+  "label": "attack",
+  "desc": "DNS tunnel, 30-char base32 labels",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 29.5,
+  "extra": [],
+  "id": "N2",
+  "cat": "DNS",
+  "label": "attack",
+  "desc": "EVASIVE DNS tunnel, 12-char labels",
+  "secs": 0.0
+ },
+ {
+  "detected": false,
+  "ttd": null,
+  "extra": [],
+  "id": "N3",
+  "cat": "DNS",
+  "label": "attack",
+  "desc": "EVASIVE DNS tunnel, dictionary-word labels",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 19.0,
+  "extra": [],
+  "id": "N4",
+  "cat": "DNS",
+  "label": "attack",
+  "desc": "DGA, 40 NXDOMAIN answers in 40 s",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 210.7,
+  "extra": [],
+  "id": "E1",
+  "cat": "C2/Exfil",
+  "label": "attack",
+  "desc": "beacon every 30 s +-1 s, 20 events",
+  "secs": 0.0
+ },
+ {
+  "detected": false,
+  "ttd": null,
+  "extra": [],
+  "id": "E2",
+  "cat": "C2/Exfil",
+  "label": "attack",
+  "desc": "EVASIVE beacon every 60 s with 40% jitter",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 41.3,
+  "extra": [],
+  "id": "E3",
+  "cat": "C2/Exfil",
+  "label": "attack",
+  "desc": "exfiltration, 40 MB in 60 s",
+  "secs": 2.2
+ },
+ {
+  "detected": false,
+  "ttd": null,
+  "extra": [],
+  "id": "E4",
+  "cat": "C2/Exfil",
+  "label": "attack",
+  "desc": "EVASIVE slow exfiltration, 15 MB over 4 min",
+  "secs": 0.9
+ },
+ {
+  "detected": true,
+  "ttd": 0.0,
+  "extra": [],
+  "id": "W1",
+  "cat": "Web",
+  "label": "attack",
+  "desc": "SQLi, plain",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 0.0,
+  "extra": [],
+  "id": "W2",
+  "cat": "Web",
+  "label": "attack",
+  "desc": "SQLi, URL-encoded",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 0.0,
+  "extra": [],
+  "id": "W3",
+  "cat": "Web",
+  "label": "attack",
+  "desc": "EVASIVE SQLi, double URL-encoded",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 0.0,
+  "extra": [],
+  "id": "W4",
+  "cat": "Web",
+  "label": "attack",
+  "desc": "EVASIVE SQLi, comment-padded keywords",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 0.0,
+  "extra": [],
+  "id": "W5",
+  "cat": "Web",
+  "label": "attack",
+  "desc": "SQLi, mixed case",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 0.0,
+  "extra": [],
+  "id": "W6",
+  "cat": "Web",
+  "label": "attack",
+  "desc": "XSS",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 0.0,
+  "extra": [],
+  "id": "W7",
+  "cat": "Web",
+  "label": "attack",
+  "desc": "path traversal, encoded slashes",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 0.0,
+  "extra": [],
+  "id": "W8",
+  "cat": "Web",
+  "label": "attack",
+  "desc": "EVASIVE path traversal, double-encoded",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 0.0,
+  "extra": [],
+  "id": "W9",
+  "cat": "Web",
+  "label": "attack",
+  "desc": "Log4Shell plain",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 0.0,
+  "extra": [],
+  "id": "W10",
+  "cat": "Web",
+  "label": "attack",
+  "desc": "Log4Shell obfuscated",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 0.0,
+  "extra": [],
+  "id": "W11",
+  "cat": "Web",
+  "label": "attack",
+  "desc": "SQLi in POST body",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 0.0,
+  "extra": [],
+  "id": "W12",
+  "cat": "Web",
+  "label": "attack",
+  "desc": "EVASIVE SQLi in a Referer header",
+  "secs": 0.0
+ },
+ {
+  "detected": false,
+  "ttd": null,
+  "extra": [],
+  "id": "W13",
+  "cat": "Web",
+  "label": "attack",
+  "desc": "EVASIVE SQLi inside TLS (encrypted)",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 5.0,
+  "extra": [],
+  "id": "L1",
+  "cat": "L2/L3",
+  "label": "attack",
+  "desc": "ARP spoofing",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 5.0,
+  "extra": [],
+  "id": "L2",
+  "cat": "L2/L3",
+  "label": "attack",
+  "desc": "rogue DHCP server",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 0.0,
+  "extra": [],
+  "id": "L3",
+  "cat": "L2/L3",
+  "label": "attack",
+  "desc": "VLAN double tagging",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 2.0,
+  "extra": [
+   "ICMP flood"
+  ],
+  "id": "L4",
+  "cat": "L2/L3",
+  "label": "attack",
+  "desc": "MAC flooding, 300 MACs in 3 s",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 0.1,
+  "extra": [],
+  "id": "L5",
+  "cat": "L2/L3",
+  "label": "attack",
+  "desc": "Teardrop-style fragments",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 2.9,
+  "extra": [],
+  "id": "L6",
+  "cat": "L2/L3",
+  "label": "attack",
+  "desc": "DHCP starvation, 50 MACs",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 0.0,
+  "extra": [],
+  "id": "O1",
+  "cat": "Other",
+  "label": "attack",
+  "desc": "cleartext FTP login",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 0.0,
+  "extra": [],
+  "id": "O3",
+  "cat": "Other",
+  "label": "attack",
+  "desc": "legacy device negotiating TLS 1.0 (policy finding)",
+  "secs": 0.0
+ },
+ {
+  "detected": true,
+  "ttd": 201.0,
+  "extra": [],
+  "id": "O2",
+  "cat": "Other",
+  "label": "attack",
+  "desc": "lateral movement, new RDP pair after baseline",
+  "secs": 0.0
+ },
+ {
+  "false_alerts": [],
+  "serious": [],
+  "packets": 35277,
+  "tuned_false_alerts": [],
+  "tuned_serious": [],
+  "id": "B1",
+  "cat": "Benign",
+  "label": "benign",
+  "desc": "5 min of normal mixed traffic (HTTPS, DNS, HTTP, ICMP, ARP, SMB)",
+  "secs": 7.0
+ },
+ {
+  "false_alerts": [],
+  "serious": [],
+  "packets": 20,
+  "tuned_false_alerts": [],
+  "tuned_serious": [],
+  "id": "B2",
+  "cat": "Benign",
+  "label": "benign",
+  "desc": "NTP polling every 64 s",
+  "secs": 0.0
+ },
+ {
+  "false_alerts": [
+   "Beaconing: periodic outbound connections"
+  ],
+  "serious": [
+   "Beaconing: periodic outbound connections"
+  ],
+  "packets": 12,
+  "tuned_false_alerts": [],
+  "tuned_serious": [],
+  "id": "B3",
+  "cat": "Benign",
+  "label": "benign",
+  "desc": "software-update check every 300 s +-1 s (HTTPS)",
+  "secs": 0.0
+ },
+ {
+  "false_alerts": [
+   "Beaconing: periodic outbound connections"
+  ],
+  "serious": [
+   "Beaconing: periodic outbound connections"
+  ],
+  "packets": 30,
+  "tuned_false_alerts": [],
+  "tuned_serious": [],
+  "id": "B4",
+  "cat": "Benign",
+  "label": "benign",
+  "desc": "monitoring-agent heartbeat every 30 s +-0.5 s",
+  "secs": 0.0
+ },
+ {
+  "false_alerts": [
+   "Large outbound transfer to external host"
+  ],
+  "serious": [
+   "Large outbound transfer to external host"
+  ],
+  "packets": 206327,
+  "tuned_false_alerts": [],
+  "tuned_serious": [],
+  "id": "B5",
+  "cat": "Benign",
+  "label": "benign",
+  "desc": "authorised cloud backup, 300 MB upload",
+  "secs": 34.9
+ },
+ {
+  "false_alerts": [
+   "SSH brute force"
+  ],
+  "serious": [
+   "SSH brute force"
+  ],
+  "packets": 15,
+  "tuned_false_alerts": [],
+  "tuned_serious": [],
+  "id": "B6",
+  "cat": "Benign",
+  "label": "benign",
+  "desc": "CI pipeline: 15 SSH logins / min to one build host",
+  "secs": 0.0
+ },
+ {
+  "false_alerts": [
+   "SYN host sweep"
+  ],
+  "serious": [
+   "SYN host sweep"
+  ],
+  "packets": 40,
+  "tuned_false_alerts": [],
+  "tuned_serious": [],
+  "id": "B7",
+  "cat": "Benign",
+  "label": "benign",
+  "desc": "Ansible: one SSH connection to each of 40 hosts",
+  "secs": 0.0
+ },
+ {
+  "false_alerts": [],
+  "serious": [],
+  "packets": 400,
+  "tuned_false_alerts": [],
+  "tuned_serious": [],
+  "id": "B8",
+  "cat": "Benign",
+  "label": "benign",
+  "desc": "web browsing: 400 normal HTTP GETs",
+  "secs": 0.1
+ },
+ {
+  "false_alerts": [],
+  "serious": [],
+  "packets": 306,
+  "tuned_false_alerts": [],
+  "tuned_serious": [],
+  "id": "B9",
+  "cat": "Benign",
+  "label": "benign",
+  "desc": "300 normal DNS lookups + 6 typo NXDOMAIN",
+  "secs": 0.1
+ },
+ {
+  "false_alerts": [
+   "ARP spoofing: 10.0.0.1 changed MAC"
+  ],
+  "serious": [
+   "ARP spoofing: 10.0.0.1 changed MAC"
+  ],
+  "packets": 2,
+  "tuned_false_alerts": [],
+  "tuned_serious": [],
+  "id": "B10",
+  "cat": "Benign",
+  "label": "benign",
+  "desc": "HA failover: gateway IP moves to a new MAC once",
+  "secs": 0.0
+ },
+ {
+  "false_alerts": [],
+  "serious": [],
+  "packets": 80000,
+  "tuned_false_alerts": [],
+  "tuned_serious": [],
+  "id": "B11",
+  "cat": "Benign",
+  "label": "benign",
+  "desc": "500 MB inbound download from a CDN",
+  "secs": 11.2
+ },
+ {
+  "false_alerts": [],
+  "serious": [],
+  "packets": 40,
+  "tuned_false_alerts": [],
+  "tuned_serious": [],
+  "id": "B12",
+  "cat": "Benign",
+  "label": "benign",
+  "desc": "file-server use: 40 SMB connections / min",
+  "secs": 0.0
+ },
+ {
+  "false_alerts": [],
+  "serious": [],
+  "packets": 20,
+  "tuned_false_alerts": [],
+  "tuned_serious": [],
+  "id": "B13",
+  "cat": "Benign",
+  "label": "benign",
+  "desc": "20 DHCP clients renew within 10 s",
+  "secs": 0.0
+ },
+ {
+  "false_alerts": [],
+  "serious": [],
+  "packets": 70,
+  "tuned_false_alerts": [],
+  "tuned_serious": [],
+  "id": "B14",
+  "cat": "Benign",
+  "label": "benign",
+  "desc": "busy resolver client: 35 large DNSSEC answers in 10 s",
+  "secs": 0.0
+ },
+ {
+  "false_alerts": [
+   "High SYN rate with completed handshakes (flash crowd or connection flood)"
+  ],
+  "serious": [],
+  "packets": 1200,
+  "tuned_false_alerts": [
+   "High SYN rate with completed handshakes (flash crowd or connection flood)"
+  ],
+  "tuned_serious": [],
+  "id": "B15",
+  "cat": "Benign",
+  "label": "benign",
+  "desc": "flash crowd: 400 real clients open :80 in 5 s",
+  "secs": 0.2
+ },
+ {
+  "false_alerts": [
+   "SYN host sweep"
+  ],
+  "serious": [
+   "SYN host sweep"
+  ],
+  "packets": 200,
+  "tuned_false_alerts": [],
+  "tuned_serious": [],
+  "id": "B16",
+  "cat": "Benign",
+  "label": "benign",
+  "desc": "busy NAT gateway: connects to 200 hosts in 10 s",
+  "secs": 0.0
+ },
+ {
+  "false_alerts": [
+   "SYN port scan"
+  ],
+  "serious": [
+   "SYN port scan"
+  ],
+  "packets": 3000,
+  "tuned_false_alerts": [],
+  "tuned_serious": [],
+  "id": "B17",
+  "cat": "Benign",
+  "label": "benign",
+  "desc": "authorised internal vulnerability scan, 3000 ports",
+  "secs": 1.3
+ },
+ {
+  "false_alerts": [],
+  "serious": [],
+  "packets": 11,
+  "tuned_false_alerts": [],
+  "tuned_serious": [],
+  "id": "B19",
+  "cat": "Benign",
+  "label": "benign",
+  "desc": "stable internal admin pairs after baseline",
+  "secs": 0.0
+ }
+]
